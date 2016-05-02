@@ -1,8 +1,13 @@
 Resources
-Paper on vnode: http://www.solarisinternals.com/si/reading/vnode.pdf
-Useful lecture: http://www.usna.edu/Users/cs/wcbrown/courses/IC221/classes/L09/Class.html
+Paper on vnode:
+http://www.solarisinternals.com/si/reading/vnode.pdf
+
+Useful lecture: 
+http://www.usna.edu/Users/cs/wcbrown/courses/IC221/classes/L09/Class.html
+
 Some insights: 
 (source: http://www.usna.edu/Users/cs/wcbrown/courses/IC221/classes/L09/Class.html)
+
 Each running process has a file descriptor table which
 contains pointers to all open i/o streams.  When a
 process starts, three entries are created in the first
